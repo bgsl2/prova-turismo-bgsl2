@@ -1,0 +1,29 @@
+model Agencia {
+    id          Int @default(autoincrement())
+    nome       String
+    cidade      String
+}
+
+model Excursao {
+    id          Int @default(autoincrement())
+    destino     String
+    data        DateTime @db.Time
+    vagas       Int
+    agencia     Agencia @relation(fields: [agenciaId], references: [id]) 
+    agenciaId   Int
+}
+
+model Viajante {
+    id          Int @default(autoincrement())
+    nome        String
+    email       String    
+}
+
+model Reserva {
+    id          Int @default(autoincrement())
+    viajante    Viajante @relation(fields: [viajanteId], references: [id])
+    viajanteId  Int
+    excursao    Excursao  @relation(fields: [excursaoId], references: [id])
+    excursaoId  Int  
+    @@unique([viajanteId, excursaoId])  
+}

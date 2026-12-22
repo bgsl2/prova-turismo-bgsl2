@@ -1,0 +1,33 @@
+{
+  "name": "recuperacao_web",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bgsl2/prova-turismo-bgsl2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/bgsl2/prova-turismo-bgsl2/issues"
+  },
+  "homepage": "https://github.com/bgsl2/prova-turismo-bgsl2#readme",
+  "dependencies": {
+    "@prisma/client": "^5.22.0",
+    "ejs": "^7.0.2",
+    "express": "^5.3.0",
+    "express-ejs-layouts": "^2.5.1"
+  },
+  "devDependencies": {
+    "init": "^0.1.2",
+    "npx": "^10.2.2",
+    "prisma": "^5.22.0",
+    "sqlite": "^5.1.1"
+  }
+}
