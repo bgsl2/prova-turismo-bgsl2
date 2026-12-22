@@ -1,7 +1,3 @@
-import express from "express"
-//teste
-const app = express()
-
-app.use(express.json())
-
-app.get()
+import { criarApp } from './src/app.js';
+const PORT = process.env.PORT || 3000;
+criarApp().listen(PORT, () => console.log(` http://localhost:${PORT}`));
