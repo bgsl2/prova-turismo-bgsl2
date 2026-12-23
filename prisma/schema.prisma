@@ -1,6 +1,6 @@
 model Agencia {
     id          Int @default(autoincrement())
-    nome       String
+    nome        String
     cidade      String
 }
 

@@ -5,4 +5,5 @@ export class ExcursoesController {
   
   async listar(req,res,next){try{res.json(await this.service.listar())} catch(e){next(e)}}
   async criar(req,res,next){try{res.status(201).json(await this.service.criar(req.body))} catch(e){next(e)}}
+  async pagina(req,res,next){try{res.render("excursoes/index", {titulo: "Excursoes", eventos: await this.service.listar()})} catch(e){next(e)}}
 }
